@@ -1,12 +1,30 @@
-# React + Vite
+# Daily Log Tracker 📓
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple full-stack app to track **daily positives and negatives**.  
+Built with **React (frontend)** and **Express + JSON file storage (backend)**.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- ➕ Add daily logs with positives and negatives.  
+- ✏️ Edit existing logs.  
+- ❌ Delete logs.  
+- 📅 Logs grouped by date.  
+- 💾 Persistent storage in `data.json`.  
+- 🎨 Styled with CSS and supports **AOS animations**.  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **Frontend**: React, Axios, Tailwind CSS, AOS (animations)  
+- **Backend**: Express.js, CORS, Node.js `fs` module  
+- **Database**: JSON file (`data.json`)  
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repo
+```bash
+git clone https://github.com/your-username/daily-log-tracker.git
+cd daily-log-tracker
